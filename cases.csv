@@ -1,0 +1,7 @@
+case,source,grade,origins,matched,privileged,confirmed_misuse
+E01,anonymous claim,C,1,yes,no,no
+E02,two copies of one article,B,1,yes,no,no
+E03,provider notice,A,1,no,no,no
+E04,independent reporting,B,2,yes,no,no
+E05,unverified post with separately confirmed session,C,1,yes,no,yes
+E06,provider notice,A,1,yes,yes,no
